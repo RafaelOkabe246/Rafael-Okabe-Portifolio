@@ -1,0 +1,27 @@
+.section{
+    opacity: 1;
+    transition: opacity 0.5s ease-in-out;
+}
+.section.fade-out{
+    opacity: 0;
+}
+
+#mainPageButton{
+    background-color: rgb(118, 211, 12);
+    color: rgb(238, 15, 15);
+}
+#mainPageButton:hover{
+    background-color: rgb(47, 51, 41);
+    color: rgb(238, 15, 15);
+}
+
+#imageArea{
+    background-color: lightblue;
+}
+
+#Main-Menu{
+    background-color: aliceblue;
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}

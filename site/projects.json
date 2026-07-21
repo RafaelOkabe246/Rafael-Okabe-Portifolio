@@ -1,0 +1,29 @@
+[
+    {
+        "ProjectName": "Scorchie Advenutures",
+        "HtmlPagePath": "Projects/Scorchie-Adventures.html",
+        "Description": "This is a simple adventure game built with HTML, CSS, and JavaScript. The game features a character named Scorchie who embarks on various adventures. Players can navigate through different levels, solve puzzles, and defeat enemies to progress in the game.",
+        "Skills": ["HTML", "CSS", "JavaScript"],
+        "ProjectImage": "https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif",
+        "ProjectVideo": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+        "Link": "https://rafaelokabe.github.io/Scorchie-Adventures/"
+    },
+    {
+        "ProjectName": "Rage On the Machine",
+        "HtmlPagePath": "Projects/Rage-On-the-Machine.html",
+        "Description": "aaaaaa",
+        "Skills": ["HTML", "CSS"],
+        "ProjectImage": "https://via.placeholder.com/150",
+        "ProjectVideo": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+        "Link": "https://rafaelokabe.github.io/Scorchie-Adventures/"
+    },
+    {
+        "ProjectName": "Rage On the Machine",
+        "HtmlPagePath": "Projects/Rage-On-the-Machine.html",
+        "Description": "aaaaaa",
+        "Skills": ["HTML", "CSS"],
+        "ProjectImage": "https://via.placeholder.com/150",
+        "ProjectVideo": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+        "Link": "https://rafaelokabe.github.io/Scorchie-Adventures/"
+    }
+]

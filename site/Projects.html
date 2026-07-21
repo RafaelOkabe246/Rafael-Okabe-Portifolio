@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--<link rel="stylesheet" href="style.css">-->
+    <style>
+        .table-wrapper {
+        overflow-x: auto;
+        }
+        .projects-table {
+        min-width: 600px;
+        }
+    </style>
+
+    <title>Projects</title>
+</head>
+<body>
+    <div>
+        <!--Some cool stuff-->
+        <nav><a href="./MainPage.html">← Back to Main Page</a></nav>
+    </div>
+
+    <section>
+        <h1>Projects</h1>
+            <div class="table-wrapper">
+                <table class="projects-table">
+                    <thead>
+                        <tr>
+                        <th>Project</th>
+                        <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody id="projects-table-body">
+                        <!-- rows added by app.js -->
+                    </tbody>
+                </table>
+            </div>
+    </section>
+
+
+    <script src="app.js"></script>
+</body>
+</html>
